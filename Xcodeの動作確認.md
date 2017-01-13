@@ -1,5 +1,5 @@
 ## SpriteKitプロジェクトの起動
-1. <a href="https://github.com/kojima/kids_programming_event/blob/master/archives/SampleSpriteKit.zip">SampleSpriteKit.png</a>をダウンロードして、展開します (リンクをクリックするとダウンロードが始まります)。
+1. <a href="https://github.com/kojima/kids_programming_event/blob/master/archives/SampleSpriteKit.zip">SampleSpriteKit.zip</a>をダウンロードして、展開します (リンクをクリックするとダウンロードが始まります)。
 2. 展開したフォルダ中の**SampleSpriteKit.xcodeproj**をダブルクリックして、XcodeでSpriteKitプロジェクトを起動します (下図参照):<br/>
 <img src="https://github.com/kojima/kids_programming_event/blob/master/screenshots/open_xcode_project.png" width="640" alt="Xcodeプロジェクトを開きます" />
 
